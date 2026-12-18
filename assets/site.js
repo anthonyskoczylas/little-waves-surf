@@ -186,6 +186,15 @@
     form.addEventListener("submit", function(ev){
       ev.preventDefault();
       window.open(waUrl(message()), "_blank", "noopener");
+      // 12-17: say on the page what happens next
+      var sent = document.getElementById("sent");
+      if(sent){
+        var first = document.getElementById("name").value.trim().split(/\s+/)[0];
+        sent.querySelector("[data-sent-name]").textContent = first ? ", " + first : "";
+        sent.hidden = false;
+        try{ sent.focus({preventScroll: true}); }catch(e){}
+        sent.scrollIntoView({block: "nearest"});
+      }
     });
     var copy = form.querySelector("[data-copy]");
     if(copy) copy.addEventListener("click", function(){

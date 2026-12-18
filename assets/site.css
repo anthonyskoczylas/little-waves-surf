@@ -370,3 +370,20 @@ textarea.input{min-height:96px;resize:vertical}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* 12-17 thanks after WhatsApp hand-off, Privacy/Terms, 404 */
+.sent{margin-top:2rem;max-width:40em;background:var(--paper);border-left:4px solid var(--sea);padding:1.2rem 1.4rem;display:grid;gap:.5rem}
+.sent[hidden]{display:none}
+.sent:focus{outline:none}
+.sent-h{font-family:var(--display);font-size:1.6rem;color:var(--night);line-height:1.1}
+.sent a{color:var(--sea);font-weight:500}
+.legal-top{padding-bottom:clamp(2.5rem,5vw,4rem)}
+.legal .wrap{max-width:720px}
+.legal h2{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:2.2rem 0 .6rem}
+.legal h2:first-child{margin-top:0}
+.legal p{margin:0 0 .9rem;line-height:1.65}
+.legal a{color:var(--sea);text-decoration:underline}
+.legal-upd{font-size:.88rem;color:var(--ink-2);margin-top:2rem!important}
+.nf-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.8rem}
+.nf-wa{margin-top:1.4rem}
+.nf-wa a{color:var(--sea);font-weight:500}
